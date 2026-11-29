@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "arvind-commuting-graph-prime-sixth-order",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/arvind-commuting-graph-prime-sixth-order",
-  "site_url": "https://papers.trureturing.org/arvind-commuting-graph-prime-sixth-order/",
   "doi": "10.5281/zenodo.24413780",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/arvind-commuting-graph-prime-sixth-order",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/arvind-commuting-graph-prime-sixth-order/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "arvind-commuting-graph-prime-sixth-order"
 }
