@@ -34,9 +34,9 @@
     "manuscript/arvind-commuting-graph-note-v2/sibling-checks.json": "5a5597f48d6a8930f8616be1aca3f61dc2d4641bb3dd84f7b7866bad2dbe0bba",
     "manuscript/arvind-commuting-graph-note-v2/verify.py": "b6f2cd2baf7adc9fca6f845c5f3de239b0e84d5d1334804608537a62e09c766b",
     "manuscript/arvind-commuting-graph-note-v2/verify_siblings.py": "961d8be587f55b9e72f7abb1e4e2c5f61d27415ac96e85523bdbce08072562c5",
-    "paper.json": "e2695bbc8c616b000dc018b4c1880790a7b686b0e4c478543043605f78fb58b5",
+    "paper.json": "649ae66b6a522a625288e0fe586556efe63a2b08dcce62521967b26bf8d2ea28",
     "paper.pdf": "d0006225adbf1cef7f50194d8be6d8139990f72facb5dcda8a1e4f08b2058a96",
     "source.archive": "d9ca2711ee5d2435d618782aa60f9c44df6a2de64a696f3357fb029e82e01d0f"
   },
-  "snapshot_identity": "fcae1716ad37cbf7537981da0886045b6d1a34546d48636fabec9d9afbbe500a"
+  "snapshot_identity": "e05d591e0d3ea455172e28c87d01a6eb37877f0e876e07365c75cb46fc0ff4c7"
 }
